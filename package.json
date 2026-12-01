@@ -19,7 +19,8 @@
     "test": "vitest --passWithNoTests",
     "test:run": "vitest run --passWithNoTests",
     "lint": "eslint src --ext .ts,.tsx",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run lint && npm run test:run && npm run build"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.16",
